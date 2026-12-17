@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T00:20:53+01:00",
-  "updatedDisplay": "17.12.2026 00:20 (Berlin)",
+  "updated": "2026-12-17T13:28:15+01:00",
+  "updatedDisplay": "17.12.2026 13:28 (Berlin)",
   "source": "Yahoo Finance chart API v8, range=3mo interval=1d",
   "rule": {
     "smaWindow": 20,
@@ -11,7 +11,7 @@
   "version": "V1.32",
   "fx": {
     "pair": "EURUSD=X",
-    "usdPerEur": 1.0673,
+    "usdPerEur": 1.0704,
     "note": "USD amount / usdPerEur = EUR amount"
   },
   "stocks": [
@@ -131,57 +131,57 @@
       "ticker": "IFX.DE",
       "name": "Infineon",
       "currency": "EUR",
-      "price": 45.19,
-      "priceDisplay": "45,19 €",
-      "dayChangePct": -17.84,
-      "sma20": 45.5622,
-      "sd20": 2.1283,
-      "z": -0.175,
-      "distFromSma20Pct": -0.82,
+      "price": 47.52,
+      "priceDisplay": "47,52 €",
+      "dayChangePct": 5.16,
+      "sma20": 45.2702,
+      "sd20": 1.7881,
+      "z": 1.258,
+      "distFromSma20Pct": 4.97,
       "signal": "Warten",
-      "reason": "1 % unter dem 20-Tage-Schnitt"
+      "reason": "5 % über dem 20-Tage-Schnitt"
     },
     {
       "ticker": "ENR.DE",
       "name": "Siemens Energy",
       "currency": "EUR",
-      "price": 123.8,
-      "priceDisplay": "123,80 €",
-      "dayChangePct": -9.71,
-      "sma20": 124.144,
-      "sd20": 5.082,
-      "z": -0.068,
-      "distFromSma20Pct": -0.28,
+      "price": 129.96,
+      "priceDisplay": "129,96 €",
+      "dayChangePct": 4.98,
+      "sma20": 124.164,
+      "sd20": 5.19,
+      "z": 1.117,
+      "distFromSma20Pct": 4.67,
       "signal": "Warten",
-      "reason": "nahe am 20-Tage-Schnitt"
+      "reason": "5 % über dem 20-Tage-Schnitt"
     },
     {
       "ticker": "RHM.DE",
       "name": "Rheinmetall",
       "currency": "EUR",
-      "price": 790.8,
-      "priceDisplay": "790,80 €",
-      "dayChangePct": -21.93,
-      "sma20": 769.51,
-      "sd20": 35.211,
-      "z": 0.605,
-      "distFromSma20Pct": 2.77,
+      "price": 786.2,
+      "priceDisplay": "786,20 €",
+      "dayChangePct": -0.58,
+      "sma20": 774.87,
+      "sd20": 33.36,
+      "z": 0.34,
+      "distFromSma20Pct": 1.46,
       "signal": "Warten",
-      "reason": "3 % über dem 20-Tage-Schnitt"
+      "reason": "1 % über dem 20-Tage-Schnitt"
     },
     {
       "ticker": "ZAL.DE",
       "name": "Zalando",
       "currency": "EUR",
-      "price": 26.48,
-      "priceDisplay": "26,48 €",
-      "dayChangePct": 23.28,
-      "sma20": 28.628,
-      "sd20": 0.7074,
-      "z": -3.036,
-      "distFromSma20Pct": -7.5,
+      "price": 26.37,
+      "priceDisplay": "26,37 €",
+      "dayChangePct": -0.42,
+      "sma20": 28.373,
+      "sd20": 0.9633,
+      "z": -2.079,
+      "distFromSma20Pct": -7.06,
       "signal": "Kaufen",
-      "reason": "8 % unter dem 20-Tage-Schnitt"
+      "reason": "7 % unter dem 20-Tage-Schnitt"
     }
   ],
   "errors": []
