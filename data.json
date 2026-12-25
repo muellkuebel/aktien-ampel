@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T20:24:25+01:00",
-  "updatedDisplay": "25.12.2026 20:24 (Berlin)",
+  "updated": "2026-12-26T00:30:09+01:00",
+  "updatedDisplay": "26.12.2026 00:30 (Berlin)",
   "source": "Yahoo Finance chart API v8, range=3mo interval=1d",
   "rule": {
     "smaWindow": 20,
@@ -11,7 +11,7 @@
   "version": "V1.32",
   "fx": {
     "pair": "EURUSD=X",
-    "usdPerEur": 1.0716,
+    "usdPerEur": 1.0704,
     "note": "USD amount / usdPerEur = EUR amount"
   },
   "stocks": [
