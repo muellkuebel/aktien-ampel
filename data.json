@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T14:08:52+01:00",
-  "updatedDisplay": "25.12.2026 14:08 (Berlin)",
+  "updated": "2026-12-25T20:24:25+01:00",
+  "updatedDisplay": "25.12.2026 20:24 (Berlin)",
   "source": "Yahoo Finance chart API v8, range=3mo interval=1d",
   "rule": {
     "smaWindow": 20,
